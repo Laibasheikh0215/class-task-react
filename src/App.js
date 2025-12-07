@@ -1,23 +1,28 @@
-import logo from './logo.svg';
-import './App.css';
+import WelcomeMessage from "./components/WelcomeMessage";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import Greeting from "./components/Greeting";
+import Counter from "./components/Counter";
+import ToggleText from "./components/ToggleText";
+import LiveInput from "./components/LiveInput";
+import FruitList from "./components/FruitList";
+import AddItemList from "./components/AddItemList";
+import LoginForm from "./components/LoginForm";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <WelcomeMessage />
+      <Header />
+      <Greeting name="Labii" />
+      <Counter />
+      <ToggleText />
+      <LiveInput />
+      <FruitList />
+      <AddItemList />
+      <LoginForm />
+      <Footer />
     </div>
   );
 }
